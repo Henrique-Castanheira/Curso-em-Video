@@ -1,0 +1,10 @@
+JavaScript serve para modificar/animar os elementos dentro do website 
+Podendo tambem alterar os arquivos do conteudo.
+
+Quem usa JS?:
+-google
+-youtube
+-facebook
+ou seja diversos sites famosos utilizan js em seu site/app
+
+Youtube não roda sem JS!
